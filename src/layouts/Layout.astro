@@ -100,9 +100,9 @@ const hreflangURL = (l: string) =>
         <link rel="alternate" hreflang="x-default" href={hreflangURL('en')} />
       </>
     )}
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="alternate icon" href="/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
+    <link rel="alternate icon" href="/favicon.ico?v=2" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
     <title>{siteTitle}</title>
     <Fragment set:html={`<script type="application/ld+json">${JSON.stringify(personSchema)}</script>`} />
     {jsonLd && <Fragment set:html={`<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`} />}
